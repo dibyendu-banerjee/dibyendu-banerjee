@@ -21,9 +21,10 @@ I am a Senior Architect with more than 20 years of experience in the IT industry
 
 ## Books, articles, and research
 
-I have co-authored two books in AI/ML and data science and published articles and research papers. One book and a research paper are linked below; I can add the other book and selected publications when their titles or links are available.
+I have co-authored two books in AI/ML and data science and published articles and research papers. Selected book and research links:
 
-- [*The Theory and Practice of Artificial Intelligence* — book information](https://www.researchgate.net/publication/393631885_The_Theory_and_Practice_of_Artificial_Intelligence_A_Handbook_for_Beginners_to_Experts_in_Machine_Learning_Deep_Learning_NLP_Generative_Al_and_Agentic_Al_Using_Python)
+- [*Data Science for Beginners*](https://www.phindia.com/Books/BookDetail/9788199757684/DATA-SCIENCE-FOR-BEGINNERS-DEY-BANERJEE-KAIRI)
+- [*The Theory and Practice of Artificial Intelligence*](https://www.shroffpublishers.com/books/9789368089469/): [book information](https://www.researchgate.net/publication/393631885_The_Theory_and_Practice_of_Artificial_Intelligence_A_Handbook_for_Beginners_to_Experts_in_Machine_Learning_Deep_Learning_NLP_Generative_Al_and_Agentic_Al_Using_Python)
 - [Research paper: socioeconomic assessment using satellite imagery](https://www.mijrd.com/papers/v4/i6/MIJRDV4I60009.pdf)
 - [Kaggle notebook: socioeconomic assessment using satellite imagery](https://www.kaggle.com/code/dibyendubanerjee/socioeconomic-assessment-using-satellite-imagery)
 
