@@ -96,6 +96,7 @@ mindmap
 | [Python for Data Engineers](https://github.com/dibyendu-banerjee/python-for-data-engineers) | End-to-end Python, SQL, ETL/ELT, reliability, testing, and pipeline engineering curriculum | Learning curriculum |
 | [Python for Data Science](https://github.com/dibyendu-banerjee/python-for-data-science) | Python, pandas, statistics, machine learning, validation, and responsible model delivery | Learning curriculum |
 | [Theory and Practice of AI](https://github.com/dibyendu-banerjee/theory-practice-ai) | Machine learning, deep learning, NLP, generative AI, and agentic AI companion code | Published book companion |
+| [Context Engineering Patterns](https://github.com/dibyendu-banerjee/context-engineering-patterns) | Context budgeting, bounded memory, scoped retrieval, prompt assembly, and runnable tests | Reference implementation |
 
 ## Agent platform architecture
 
