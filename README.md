@@ -8,15 +8,15 @@ I am a Senior Architect with more than 20 years of experience in the IT industry
 
 - Explainable and multimodal AI
 - Computer vision and image authenticity analysis
-- Geospatial AI and satellite-image analysis
+- Geospatial AI and spatial socioeconomic analysis
 - Large language models and natural-language interfaces
 - Optimization and AI-supported decision systems
 
 ## Selected work
 
-- [Socioeconomic assessment with satellite imagery and LLMs](https://github.com/dibyendu-banerjee/socioeconomic-geospatial-analysis-llm) — an exploratory framework for interpreting infrastructure and socioeconomic patterns from geospatial inputs.
-- [Deepfake image classification](https://github.com/dibyendu-banerjee/glass_box_forensic_deepfake_classification) — an image-authenticity workflow with model evaluation, error analysis, and multimodal prompting.
-- [Constraint-uncertain optimization](https://github.com/dibyendu-banerjee/culp-optimization) — a prototype connecting natural-language requirements with optimization models and explainable outputs.
+- [Geospatial socioeconomic exploration with Gemini](https://github.com/dibyendu-banerjee/socioeconomic-geospatial-analysis-llm) — an exploratory notebook that uses a location reference and LLM-generated hypotheses; it does not directly analyze satellite-image pixels.
+- [Deepfake image classification study](https://github.com/dibyendu-banerjee/glass_box_forensic_deepfake_classification) — a research write-up on classifier evaluation, confidence analysis, and forensic error review; executable code is not currently included.
+- [Constraint-uncertain nurse scheduling](https://github.com/dibyendu-banerjee/culp-optimization) — a PuLP prototype for staffing coverage and soft workload constraints.
 - [AI book companion code](https://github.com/dibyendu-banerjee/theory-practice-ai) — code and notebooks accompanying *The Theory and Practice of Artificial Intelligence*, co-authored with Sourav Kairi and Shatabdi Mondal.
 
 ## Books, articles, and research
