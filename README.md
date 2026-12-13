@@ -1,7 +1,6 @@
 # Dibyendu Banerjee
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1F3A,100:2F80ED&height=220&section=header&text=Dibyendu%20Banerjee&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20Strategic%20Cloud%2C%20Data%20%26%20AI%20Architect&descAlignY=58&descSize=18" alt="Dibyendu Banerjee - Software Engineer and Strategic Cloud, Data and AI Architect" />
+
 
   <h3>Hands-on architect for enterprise AI systems, agent platforms, context engineering, and data platforms</h3>
 
@@ -16,11 +15,11 @@
   </p>
 </div>
 
-**Senior Architect | Software Engineer | Strategic Cloud, Data & AI Architect | 20+ years in IT**
+**Senior Architect | AI-ML Professional | Strategic Cloud, Data & AI Architect | 20+ years in IT**
 
 I am a hands-on technology professional with more than 20 years of experience in information technology. I design and implement enterprise-grade intelligent systems across cloud platforms, data engineering, machine learning, generative AI, agentic AI, and modern software architecture. This GitHub presence documents practical code, repeatable experiments, technical curricula, and research implementations.
 
-> 20+ years of IT experience does not imply 20+ years of AI/ML experience. My AI and machine learning work is documented transparently through its repositories and publications.
+> Current Role Involvement: AI-Agent Platform Architect
 
 ## Expertise
 
