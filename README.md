@@ -1,10 +1,10 @@
 # Dibyendu Banerjee
 
-**Applied AI and machine learning | Explainable and multimodal systems | Research-oriented engineering**
+**Senior Architect | AI/ML and Data Science | 20+ years in IT**
 
-I explore practical AI methods for complex, real-world problems, with interests spanning explainable AI, computer vision, geospatial analysis, language models, and optimization. My repositories document experiments, implementation details, and learning resources.
+I am a Senior Architect with more than 20 years of experience in the IT industry, working across AI, machine learning, and data science. I have co-authored two books in AI/ML and data science and published articles and research papers. My GitHub documents practical projects and research explorations in explainable AI, computer vision, geospatial analysis, language models, and optimization.
 
-## Research interests
+## Areas of work
 
 - Explainable and multimodal AI
 - Computer vision and image authenticity analysis
@@ -19,10 +19,12 @@ I explore practical AI methods for complex, real-world problems, with interests 
 - [Constraint-uncertain optimization](https://github.com/dibyendu-banerjee/culp-optimization) — a prototype connecting natural-language requirements with optimization models and explainable outputs.
 - [AI book companion code](https://github.com/dibyendu-banerjee/theory-practice-ai) — code and notebooks accompanying *The Theory and Practice of Artificial Intelligence*, co-authored with Sourav Kairi and Shatabdi Mondal.
 
-## Publications and learning resources
+## Books, articles, and research
 
+I have co-authored two books in AI/ML and data science and published articles and research papers. One book and a research paper are linked below; I can add the other book and selected publications when their titles or links are available.
+
+- [*The Theory and Practice of Artificial Intelligence* — book information](https://www.researchgate.net/publication/393631885_The_Theory_and_Practice_of_Artificial_Intelligence_A_Handbook_for_Beginners_to_Experts_in_Machine_Learning_Deep_Learning_NLP_Generative_Al_and_Agentic_Al_Using_Python)
 - [Research paper: socioeconomic assessment using satellite imagery](https://www.mijrd.com/papers/v4/i6/MIJRDV4I60009.pdf)
-- [Book information](https://www.researchgate.net/publication/393631885_The_Theory_and_Practice_of_Artificial_Intelligence_A_Handbook_for_Beginners_to_Experts_in_Machine_Learning_Deep_Learning_NLP_Generative_Al_and_Agentic_Al_Using_Python)
 - [Kaggle notebook: socioeconomic assessment using satellite imagery](https://www.kaggle.com/code/dibyendubanerjee/socioeconomic-assessment-using-satellite-imagery)
 
 ## Connect
